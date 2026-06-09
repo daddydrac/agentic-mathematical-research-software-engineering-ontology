@@ -1,4 +1,4 @@
-# Invariant Forge
+# Ontological Mathematics Researcher + Software Engineering Graph
 
 **A BFO/CCO-aligned OWL-DL ontology for mathematical discovery, software engineering planning, DevOps awareness, risk reasoning, simplicity pressure, and control-flow correctness.**
 
