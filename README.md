@@ -409,7 +409,7 @@ Every generative necessity claim must state proof status.
 Keep concrete project facts as individuals outside the core ontology:
 
 ```turtle
-@prefix iforge: <https://aktiver.io/ontology/invariant-forge#> .
+@prefix iforge: <https://agentic.researcher/ontology/invariant-forge#> .
 @prefix ex: <https://example.org/project/> .
 
 ex:HybridRetrievalPlan_001
@@ -460,9 +460,9 @@ Invariant Forge intentionally avoids:
 ## Version
 
 ```text
-Ontology IRI: https://aktiver.io/ontology/invariant-forge
-Version IRI:  https://aktiver.io/ontology/invariant-forge/0.1.0
-Namespace:    https://aktiver.io/ontology/invariant-forge#
+Ontology IRI: https://agentic.researcher/ontology/invariant-forge
+Version IRI:  https://agentic.researcher/ontology/invariant-forge/0.1.0
+Namespace:    https://agentic.researcher/ontology/invariant-forge#
 Prefix:       iforge
 Status:       draft
 Date:         2026-06-09
